@@ -21,6 +21,10 @@ Full fork-specific merge and maintenance notes: [`docs/src/fork-changes.md`](./d
 
 **Upstream Tests** shows upstream Zed's test status. **Fork Sync** shows this fork's sync, build, and release status. Fork builds do not run a separate test suite.
 
+![Zed screenshot](./assets/readme/screenshot.png)
+
+---
+
 ### Installation
 
 On macOS, Linux, and Windows you can [download Zed directly](https://zed.dev/download) or install Zed via your local package manager ([macOS](https://zed.dev/docs/installation#macos)/[Linux](https://zed.dev/docs/linux#installing-via-a-package-manager)/[Windows](https://zed.dev/docs/windows#package-managers)).
